@@ -1,0 +1,358 @@
+:root {
+    --amarelo-senna: #FFF100;
+    /* amarelo vivo do capacete */
+    --preto-senna: #000000;
+    /* fundo principal */
+    --azul-senna: #0033A0;
+    /* azul profundo (mantido para contraste) */
+    --vermelho-senna: #D32F2F;
+    /* vermelho forte, detalhes */
+    --branco: #ffffff;
+    /* branco puro para contraste */
+    --cinza-claro: #f7f7f7;
+    /* deixado para elementos específicos */
+    --cinza-escuro: #1a1a1a;
+    /* não será mais fundo, mas usado em caixas */
+}
+
+body {
+    font-size: 1rem;
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--preto-senna);
+    color: var(--branco);
+}
+
+header {
+    background-color: var(--preto-senna);
+    border-bottom: 2px solid var(--vermelho-senna);
+}
+
+/* Nav link estilizado nas cores do Senna */
+.nav-link {
+    color: var(--branco);
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--vermelho-senna);
+}
+
+/* Fundo da seção inicial com imagem do Senna */
+.inicio-fundo {
+    background-image: url('img/senna-fundo.jpg');
+    background-size: cover;
+    background-position: center;
+    border-radius: 80px;
+    width: 100%;
+    height: 606px;
+    padding: 40px;
+    margin: 0 auto;
+    box-shadow: 0 0 25px var(--vermelho-senna);
+}
+
+/* Botão com cores do Senna */
+.botao-inicio {
+    background-color: var(--vermelho-senna);
+    color: var(--branco);
+    border-radius: 30px;
+    border: none;
+    width: 14em;
+    height: 3em;
+    font-weight: 700;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.botao-inicio:hover {
+    background-color: var(--branco);
+    color: var(--vermelho-senna);
+}
+
+/* Título grande com sombra nas cores do Senna */
+.display-4 {
+    text-shadow: -4px 4px var(--amarelo-senna);
+}
+
+/* Seção sobre com símbolos sutis no background */
+#sobre {
+    position: relative;
+    padding-top: 5rem;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    background: url('img/bandeira-brasil.png') top right no-repeat,
+        url('img/capacete-senna.png') bottom left no-repeat;
+    background-size: 150px 150px;
+    color: var(--branco);
+}
+
+/* Título secundário com fonte Lemon */
+h2 {
+    font-family: 'Lemon', serif;
+    font-size: 2.5em;
+    color: var(--amarelo-senna);
+    font-weight: 700;
+}
+
+/* Galeria com fundo preto e detalhes */
+#galeria {
+    background-color: var(--preto-senna);
+    border-top: 2px solid var(--vermelho-senna);
+}
+
+/* Fundo decorativo na galeria */
+.fundo-galeria {
+    background: url('img/volante.png') bottom right no-repeat;
+    background-size: 120px 120px;
+}
+
+/* Seção de contato com imagem do capacete */
+#contato {
+    background-image: url('img/capacete-senna-fundo.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 4rem 0;
+    color: var(--branco);
+}
+
+/* Caixa do formulário com fundo escuro e detalhes */
+.formulario {
+    background-color: rgba(0, 0, 0, 0.85);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 0 15px var(--vermelho-senna);
+    font-weight: 700;
+    color: var(--branco);
+}
+
+/* Botão do formulário com vermelho Senna */
+.formulario button {
+    background-color: var(--vermelho-senna);
+    border: none;
+    color: var(--branco);
+    font-weight: 700;
+    transition: background-color 0.3s ease;
+}
+
+.formulario button:hover {
+    background-color: var(--branco);
+    color: var(--vermelho-senna);
+}
+
+/* Inputs com fundo escuro */
+.form-control {
+    background-color: #1a1a1a;
+    border-radius: 8px;
+    border: 1px solid var(--vermelho-senna);
+    font-weight: 600;
+    color: var(--branco);
+}
+
+.form-control::placeholder {
+    color: #bbbbbb;
+}
+
+.form-control:focus {
+    border-color: var(--amarelo-senna);
+    box-shadow: 0 0 8px var(--amarelo-senna);
+    background-color: #111;
+    color: var(--branco);
+}
+
+/* Imagens com bordas arredondadas e brilho amarelo */
+img {
+    border-radius: 20px;
+    box-shadow: 0 0 15px var(--amarelo-senna);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 25px var(--amarelo-senna);
+}
+
+/* Rodapé com fundo escuro */
+footer {
+    background-color: var(--preto-senna);
+    color: var(--branco);
+    border-top: 2px solid var(--vermelho-senna);
+}
+
+#acessibilidade-btn {
+    background-color: var(--amarelo-senna);
+    color: var(--preto-senna);
+    font-weight: 700;
+    border: 2px solid var(--vermelho-senna);
+    border-radius: 10px;
+    padding: 0.6rem 1rem;
+    transition: 0.3s ease;
+}
+
+#acessibilidade-btn:hover {
+    background-color: var(--vermelho-senna);
+    color: var(--branco);
+}
+
+/* Modo alto contraste */
+.alto-contraste {
+    background-color: #000 !important;
+    color: #FFF !important;
+}
+
+.alto-contraste a,
+.alto-contraste .nav-link {
+    color: #FFD700 !important;
+}
+
+.alto-contraste .form-control {
+    background-color: #222 !important;
+    color: #FFF !important;
+    border-color: #FFD700 !important;
+}
+
+/* Modo alto contraste */
+.alto-contraste {
+    background-color: #000 !important;
+    color: #FFF !important;
+}
+
+.alto-contraste a,
+.alto-contraste .nav-link {
+    color: #FFD700 !important;
+}
+
+.alto-contraste .form-control {
+    background-color: #222 !important;
+    color: #FFF !important;
+    border-color: #FFD700 !important;
+}
+
+body {
+
+    background-attachment: fixed;
+    background-size: cover;
+    color: white;
+}
+
+.inicio-fundo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    /* empilha verticalmente */
+    text-align: center;
+    min-height: 100vh;
+    /* ocupa a altura da tela */
+}
+
+.botao-inicio {
+    margin-top: 20px;
+}
+
+.nome-senna .verde {
+    color: #009B3A;
+    /* verde da bandeira do Brasil */
+    font-weight: 900;
+}
+
+.nome-senna .amarelo {
+    color: #009B3A;
+    /* amarelo da bandeira do Brasil */
+    font-weight: 900;
+}
+
+body body body {
+    animation: animarDegrade 5s infinite alternate;
+    background: linear-gradient(135deg, rgb(255, 0, 0), rgb(0, 0, 0));
+    background-size: 400% 400%;
+    background-attachment: fixed;
+    color: white;
+}
+
+/* Animação do degradê RGB */
+@keyframes animarDegrade {
+    0% {
+        background: linear-gradient(135deg, rgb(255, 0, 0), rgb(0, 0, 0));
+    }
+
+    50% {
+        background: linear-gradient(135deg, rgb(100, 0, 0), rgb(0, 0, 0));
+    }
+
+    100% {
+        background: linear-gradient(135deg, rgb(0, 0, 0), rgb(255, 0, 0));
+    }
+}
+
+.nav-link {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.25rem;
+    /* aumenta o tamanho */
+    font-weight: 600;
+    /* deixa um pouco mais forte */
+    padding: 0.75rem 1.25rem;
+    color: white !important;
+    /* para garantir que a cor fique branca */
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+    color: #FFD700;
+    /* amarelo para destacar ao passar o mouse */
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.nav-link {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.25rem;
+    /* tamanho maior */
+    font-weight: 600;
+    /* negrito médio */
+    padding: 0.75rem 1.25rem;
+    color: white !important;
+    border: 2px solid white;
+    /* borda branca */
+    border-radius: 12px;
+    /* cantos arredondados */
+    transition:
+        color 0.3s ease,
+        border-color 0.3s ease,
+        background-color 0.3s ease;
+    text-align: center;
+    display: inline-block;
+    margin: 0 0.3rem;
+    /* espaçamento entre os botões */
+}
+
+.nav-link:hover,
+.nav-link:focus {
+    color: #FFD700;
+    /* amarelo */
+    border-color: #FFD700;
+    /* borda amarelo ao passar o mouse */
+    background-color: rgba(255, 215, 0, 0.1);
+    /* leve fundo amarelo translúcido */
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.nav {
+    margin: 0 auto;
+    /* centraliza o ul */
+    display: flex;
+    gap: 1rem;
+    /* espaço entre os links */
+}
+
+nav.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.nav {
+    display: flex;
+    gap: 1.5rem;
+}

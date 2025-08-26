@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <title>Ayrton Senna</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="p-5">
+        <nav class="container d-flex justify-content-between align-items-center">
+            <img src="img/images.jfif" alt="Logotipo Ayrton Senna" title="Logo Ayrton Senna - domínio público" class="nav-img" loading="lazy">
+            <ul class="nav mt-5"> 
+                <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&display=swap" rel="stylesheet">
+                <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+                <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+                <li class="nav-item"><a class="nav-link" href="#galeria">Galeria</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container my-5">
+
+        <section id="inicio" class="my-5">
+            <div class="inicio-fundo d-flex justify-content-between align-items-center">
+                <div class="esquerda-conteudo">
+                    <h1 class="display-4 text-white fst-italic fw-bold">
+                        <h1 class="display-4 text-white fst-italic fw-bold">
+                            Bem-vindo ao legado imortal de 
+                            <span class="nome-senna">
+                              <span class="verde">Ayrton</span> <span class="amarelo">Senna</span>
+                            </span>
+                          </h1>
+                          
+                    
+                    <img src="img/HD-wallpaper-f1-ayrton-senna-ayrton-senna-ferrari-formula-1-mclaren-monaco-thumbnail.jpg"
+                        alt="Assinatura de Ayrton Senna" class="mb-3" width="500" height="440" loading="lazy">
+                    <a href="#sobre" class="btn btn-primary btn-lg botao-inicio fw-semibold">Quero saber mais!</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="my-5 pt-6 secao-tropicalia">
+            <div class="container d-flex align-items-center">
+                <div class="col-5">
+                    <h2>Quem foi Ayrton Senna?</h2>
+                    <p class="p-2">
+                        Ayrton Senna da Silva foi um dos maiores pilotos da história da Fórmula 1. Nascido em 21 de
+                        março de 1960, em São Paulo, Senna conquistou três campeonatos mundiais (1988, 1990 e 1991) e é
+                        lembrado por sua habilidade excepcional na chuva, sua coragem nas pistas e seu espírito
+                        competitivo.
+                        Ele faleceu tragicamente em 1º de maio de 1994, durante o Grande Prêmio de San Marino, mas seu
+                        legado vive até hoje como símbolo de determinação, talento e orgulho nacional.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria">
+            <h2 class="text-center pt-5">Galeria</h2>
+            <div class="container p-3 mt-3 fundo-galeria">
+                <div class="row justify-content-md-center">
+                    <div class="col-md-4">
+                        <img src="img/download (1).jfif" class="img-fluid rounded-5" alt="Senna no pódio"
+                            loading="lazy">
+                    </div>
+                    <div class="col-md-4">
+                        <img src="img/mclaren-usa-phoenix-ayrton-senna-wallpaper-preview.jpg"
+                            class="img-fluid rounded-5" alt="Senna na McLaren" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato">
+            <div class="container p-5 d-flex justify-content-center">
+                <div class="col-md-8 col-lg-10 rounded-5 formulario">
+                    <h2 class="mb-3">Entre em contato</h2>
+                    <form>
+                        <div class="form-group mb-3">
+                            <label for="nome">Nome</label>
+                            <input type="O maior piloto de fórmula 1 da história" id="Ayrton Senna" name="nome" class="form-control rounded-3 mt-1"
+                                placeholder="Digite seu nome completo">
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" class="form-control rounded-3 mt-1"
+                                placeholder="Digite seu email">
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" class="form-control rounded-4 mt-2" rows="4"
+                                placeholder="Escreva sua mensagem"></textarea>
+                        </div>
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-primary btn-lg rounded-pill tamanho-botao">Enviar
+                                mensagem</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-center p-3 fst-italic">
+        <p>Siga o legado nas redes:</p>
+        <i class="bi bi-youtube"></i>
+        <i class="bi bi-instagram"></i>
+        <i class="bi bi-twitter-x"></i>
+        <p class="mt-3">@AyrtonSenna</p>
+        <p class="mt-3">Homenagem fictícia a Ayrton Senna. Projeto educativo sem fins comerciais.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+<button id="acessibilidade-btn" class="btn btn-warning position-fixed" style="top: 1rem; right: 1rem; z-index: 1050;">
+    <i class="bi bi-universal-access"></i> Acessibilidade
+</button>
+<script>
+    document.getElementById('acessibilidade-btn').addEventListener('click', () => {
+        document.body.classList.toggle('alto-contraste');
+    });
+    </script>
+<!-- Menu de acessibilidade oculto inicialmente -->
+<div id="menu-acessibilidade" class="position-fixed bg-dark text-white p-3 rounded shadow"
+    style="top: 4rem; right: 1rem; z-index: 1050; display: none;">
+    <p class="fw-bold mb-2">Acessibilidade</p>
+    <button id="aumentar-texto" class="btn btn-light btn-sm w-100 mb-2">Aumentar Texto</button>
+    <button id="diminuir-texto" class="btn btn-light btn-sm w-100 mb-2">Diminuir Texto</button>
+    <button id="contraste" class="btn btn-danger btn-sm w-100">Alto Contraste</button>
+</div>
+<script>
+    let tamanhoFonteAtual = 1;
+    
+    document.getElementById('acessibilidade-btn').addEventListener('click', () => {
+        const menu = document.getElementById('menu-acessibilidade');
+        menu.style.display = (menu.style.display === 'none' || menu.style.display === '') ? 'block' : 'none';
+    });
+    
+    document.getElementById('aumentar-texto').addEventListener('click', () => {
+        if (tamanhoFonteAtual < 1.8) {
+            tamanhoFonteAtual += 0.1;
+            document.body.style.fontSize = `${tamanhoFonteAtual}rem`;
+        }
+    });
+    
+    document.getElementById('diminuir-texto').addEventListener('click', () => {
+        if (tamanhoFonteAtual > 0.8) {
+            tamanhoFonteAtual -= 0.1;
+            document.body.style.fontSize = `${tamanhoFonteAtual}rem`;
+        }
+    });
+    
+    document.getElementById('contraste').addEventListener('click', () => {
+        document.body.classList.toggle('alto-contraste');
+    });
+    </script>
+    
